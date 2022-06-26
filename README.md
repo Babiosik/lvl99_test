@@ -1,16 +1,26 @@
 # test_lvl99
 
-A new Flutter project.
+Test work for Level99
 
-## Getting Started
+## A Game
 
-This project is a starting point for a Flutter application.
+### Screenshots
 
-A few resources to get you started if this is your first Flutter project:
+<details>
+  <summary>In a menu</summary>
+  ![Main menu](/example/s0.png "Main menu")
+  ![Game menu](/example/s1.png "Game menu")
+  ![History scores](/example/s2.png "History scores")
+  ![Settings](/example/s3.png "Settings")
+</details>
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+<details>
+  <summary>In a game</summary>
+  ![Gameplay](/example/g0.png "Gameplay")
+  ![Death](/example/g1.png "Death")
+  ![Pause](/example/g2.png "Pause")
+</details>
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+### Download
+
+[Android apk](https://gitlab.com/Babiosik/lvl99_test/-/raw/d83b3498a510589cd1902110eed56648904f7c59/example/release.apk)
