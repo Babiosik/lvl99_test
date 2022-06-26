@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "745185294759",
+    "project_id": "lvl99test",
+    "storage_bucket": "lvl99test.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:745185294759:android:576e9b4df3f89c52645e82",
+        "android_client_info": {
+          "package_name": "com.example.test_lvl99"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "745185294759-9dhvfic60iubon7l26mjg551nig14o5t.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAa_9SZUPUVt_16rgBE0OBJA87CCW9UwzM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "745185294759-9dhvfic60iubon7l26mjg551nig14o5t.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
