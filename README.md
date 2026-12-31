@@ -1,26 +1,28 @@
-# test_lvl99
+# 🚀 Space Shuttle Game
 
-Test work for Level99
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Flame](https://img.shields.io/badge/Flame-FF6F00?style=flat-square) ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white)
 
-## A Game
+A Flutter game made as a test task for Level99.
 
-### Screenshots
+**Uses:** Flame, Hive (local storage), Firebase Remote Config, OneSignal, AppsFlyer.
 
-<details>
-  <summary>In a menu</summary>
-  ![Main menu](/example/s0.png "Main menu")
-  ![Game menu](/example/s1.png "Game menu")
-  ![History scores](/example/s2.png "History scores")
-  ![Settings](/example/s3.png "Settings")
-</details>
+## 📱 Menu
 
-<details>
-  <summary>In a game</summary>
-  ![Gameplay](/example/g0.png "Gameplay")
-  ![Death](/example/g1.png "Death")
-  ![Pause](/example/g2.png "Pause")
-</details>
+<p>
+  <img src="example/s0.png" width="180" alt="s0">
+  <img src="example/s1.png" width="180" alt="s1">
+  <img src="example/s2.png" width="180" alt="s2">
+  <img src="example/s3.png" width="180" alt="s3">
+</p>
 
-### Download
+## 🎮 Gameplay
 
-[Android apk](https://gitlab.com/Babiosik/lvl99_test/-/raw/d83b3498a510589cd1902110eed56648904f7c59/example/release.apk)
+<p>
+  <img src="example/g0.png" width="180" alt="g0">
+  <img src="example/g1.png" width="180" alt="g1">
+  <img src="example/g2.png" width="180" alt="g2">
+</p>
+
+## ⬇️ Download
+
+[Android APK](https://gitlab.com/Babiosik/lvl99_test/-/raw/d83b3498a510589cd1902110eed56648904f7c59/example/release.apk)
